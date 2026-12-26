@@ -1,5 +1,5 @@
 ## AugmentedSentience
-AI Engineering &amp; Development
+AI Engineering &amp; Full-Stack Development
 
 ## The Developer's profile [GitHub Profile](https://github.com/Gabrieliam42)
 <!--
