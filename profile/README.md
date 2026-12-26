@@ -1,5 +1,5 @@
 ## AugmentedSentience **
-AI Engineering &amp; Development**
+AI Engineering &amp; Development
 
 <!--
 
